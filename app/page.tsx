@@ -12,12 +12,12 @@ const assetPath = (path: string) => `${siteBasePath}${path}`;
 const workPackages = [
   {
     number: "01",
-    title: "Eligibility & Opportunity",
+    title: "Readiness & Opportunity",
     summary:
-      "Confirm programme eligibility and identify where your current data can support a real Catena-X opportunity.",
-    deliverable: "Eligibility & Opportunity Report",
+      "Identify where Catena-X could help your company and what data you already have to support a use case.",
+    deliverable: "Initial readiness and opportunity assessment",
     details: [
-      "Confirm the company’s eligibility for the programme.",
+      "Clarify the business goal and what a useful first step would look like.",
       "Review the company’s supply-chain position and fit within the Catena-X participant landscape.",
       "Review available product, supplier/customer, quality and traceability data.",
     ],
@@ -57,36 +57,31 @@ const workPackages = [
     details: [
       "Define immediate action items.",
       "Identify and mitigate risks and issues.",
-      "Support successful Catena-X participation.",
-      "Support successful programme completion.",
+      "Identify dependencies, responsibilities and milestones for a possible pilot.",
     ],
   },
   {
     number: "05",
-    title: "Application Pack",
+    title: "Pilot Preparation",
     summary:
-      "Prepare the Catena-X application pack and coordinate the technical and governance inputs.",
-    deliverable: "Complete, deadline-ready application pack",
+      "Define what a pilot would need before committing time, data or partners.",
+    deliverable: "Pilot brief with scope, inputs and success criteria",
     details: [
-      "Ensure technical readiness.",
-      "Engage technical and governance partners.",
-      "List required technical tools, protocols and procurement activities.",
-      "Share best practices from previous projects.",
-      "Support timely application and compliance with all deadlines.",
+      "Define the minimum dataset, technical setup and access permissions.",
+      "Identify the partners and responsibilities needed for a pilot.",
+      "Agree what to test and how to judge the result.",
     ],
   },
   {
     number: "06",
-    title: "Use Case Execution",
+    title: "Pilot & Validation",
     summary:
-      "Support both use cases through to successful completion and productive data exchange.",
-    deliverable: "Executed, demonstrated Catena-X data exchange",
+      "If a pilot is agreed, test one selected data exchange and assess what it would take to put it into operation.",
+    deliverable: "Pilot findings and recommended next steps",
     details: [
-      "Showcase technical execution at GATE.",
-      "Engage technical and governance partners.",
-      "Share implementation best practices from previous projects.",
-      "Support the actual execution of data exchange.",
-      "Support timely completion and compliance with all deadlines.",
+      "Test the selected exchange with the agreed data and partners.",
+      "Review the results against the pilot’s success criteria.",
+      "Record outstanding issues before any production rollout.",
     ],
   },
 ];
@@ -200,10 +195,10 @@ export default function Home() {
         </button>
         <nav className={menuOpen ? "nav-open" : ""} aria-label="Main navigation">
           <a href="#opportunity" onClick={() => setMenuOpen(false)}>Opportunity</a>
-          <a href="#journey" onClick={() => setMenuOpen(false)}>The service</a>
+          <a href="#journey" onClick={() => setMenuOpen(false)}>Readiness steps</a>
           <a href="#gate" onClick={() => setMenuOpen(false)}>About GATE</a>
           <a className="nav-cta" href="#contact" onClick={() => setMenuOpen(false)}>
-            Check my fit
+            Send an enquiry
           </a>
         </nav>
       </header>
@@ -221,64 +216,62 @@ export default function Home() {
           <i className="link link-4" />
         </div>
         <div className="hero-copy">
-          <p className="eyebrow">A fully EU-funded readiness service for Bulgarian automotive companies</p>
+          <p className="eyebrow">Catena-X readiness for Bulgarian automotive companies</p>
           <h1>
             Your route into Europe’s automotive <em>data ecosystem.</em>
           </h1>
           <p className="hero-lead">
-            Understand data spaces, identify a viable Catena-X use case and move
-            from data preparation to production exchange—with end-to-end support
-            from GATE Institute.
+            Talk to GATE Institute about what your company could do with Catena-X,
+            which data you already have and what it would take to test a use case.
           </p>
           <div className="hero-actions">
             <a className="button button-primary" href="#contact">
-              Explore your eligibility <span aria-hidden="true">↗</span>
+              Send a general enquiry <span aria-hidden="true">↗</span>
             </a>
             <a className="text-link" href="#journey">
-              See the 6-stage journey <span aria-hidden="true">↓</span>
+              See the readiness steps <span aria-hidden="true">↓</span>
             </a>
           </div>
         </div>
-        <aside className="funding-orbit" aria-label="Funding overview">
+        <div className="readiness-orbit" aria-hidden="true">
           <div className="orbit-ring orbit-one" />
           <div className="orbit-ring orbit-two" />
-          <div className="funding-core">
-            <span>combined support</span>
-            <strong>~€20–25K</strong>
-            <small>for eligible companies</small>
+          <div className="readiness-core">
+            <span>Catena-X</span>
+            <strong>Readiness</strong>
+            <small>with GATE Institute</small>
           </div>
-          <div className="orbit-chip orbit-chip-a">EU funded</div>
-          <div className="orbit-chip orbit-chip-b">End-to-end</div>
-          <div className="orbit-chip orbit-chip-c">Industry ready</div>
-        </aside>
+          <div className="orbit-chip orbit-chip-a">Use cases</div>
+          <div className="orbit-chip orbit-chip-b">Data gaps</div>
+          <div className="orbit-chip orbit-chip-c">Pilot planning</div>
+        </div>
         <div className="hero-proof">
           <span>GATE Institute</span>
-          <span>Data Space Accelerator</span>
+          <span>Automotive data spaces</span>
           <span>EDIH InnovationAmp</span>
         </div>
       </section>
 
-      <section className="eligibility-bar" aria-label="Eligibility snapshot">
-        <p>Initial eligibility snapshot</p>
-        <div><strong>&gt;10</strong><span>employees</span></div>
-        <div><strong>&lt;248</strong><span>employees</span></div>
-        <div><strong>&gt;€500K</strong><span>annual revenue</span></div>
-        <div><strong>&lt;€50M</strong><span>annual revenue</span></div>
-        <a href="#contact">Confirm with GATE →</a>
+      <section className="intake-notice" aria-label="Programme status">
+        <div>
+          <p>2026 Data Space Accelerator: applications closed</p>
+          <span>GATE continues to accept general enquiries about Catena-X readiness.</span>
+        </div>
+        <a href="#contact">Contact GATE <span aria-hidden="true">→</span></a>
       </section>
 
-      <section className="proposal-ribbon" aria-label="What the proposal enables">
+      <section className="proposal-ribbon" aria-label="What to explore with GATE">
         <article>
           <span>01</span>
-          <p>Understand data-space concepts and prepare to join Catena-X.</p>
+          <p>Understand what Catena-X means for your business.</p>
         </article>
         <article>
           <span>02</span>
-          <p>Receive GATE support from data preparation to production exchange.</p>
+          <p>Identify the data you have and what is missing.</p>
         </article>
         <article>
           <span>03</span>
-          <p>Be among the first Bulgarian companies active in Germany’s leading data-space initiatives.</p>
+          <p>Decide whether a small pilot makes sense and what it would require.</p>
         </article>
       </section>
 
@@ -309,20 +302,20 @@ export default function Home() {
         </div>
         <div className="strategic-callout" data-reveal>
           <p>For automotive suppliers, Catena-X can open access to global supply chains, improve operational efficiency through trusted data exchange and strengthen competitiveness in the European automotive market.</p>
-          <a href="https://catena-x.net/ecosystem/overview/" target="_blank" rel="noreferrer">
-            Explore the official Catena-X ecosystem ↗
+          <a href="https://catena-x.net/ecosystem/onboarding/" target="_blank" rel="noreferrer">
+            See the official Catena-X onboarding guide ↗
           </a>
         </div>
       </section>
 
       <section className="section journey" id="journey">
         <div className="section-heading section-heading-light" data-reveal>
-          <p className="eyebrow">The GATE service</p>
-          <h2>Six work packages. One usable outcome.</h2>
+          <p className="eyebrow">The GATE readiness approach</p>
+          <h2>Six steps from exploration to a possible pilot.</h2>
           <p>
-            GATE helps management understand what to fix, what to pilot and how
-            to approach the accelerator offer—then supports execution through to
-            a productive data exchange.
+            Start with your business priorities and available data. These steps show
+            what a readiness engagement could cover. GATE and your company would
+            agree the scope and terms separately before any work begins.
           </p>
         </div>
         <div className="journey-list">
@@ -348,42 +341,31 @@ export default function Home() {
       </section>
 
       <section className="section programmes">
+        <div className="programme-card innovation" data-reveal>
+          <Image src={assetPath("/innovationamp-logo.png")} alt="InnovationAmp" width={400} height={120} />
+          <div className="programme-kicker">Separate support route</div>
+          <h2>Test before you invest.</h2>
+          <p>
+            Eligible SMEs can request a digital maturity assessment or discuss a
+            Test Before Invest project covering data and AI. InnovationAmp confirms
+            eligibility and scope before agreeing the service.
+          </p>
+          <a href="https://innovationamp.eu/en/easy-application/" target="_blank" rel="noreferrer">
+            Check eligibility with InnovationAmp ↗
+          </a>
+        </div>
         <div className="programme-card accelerator" data-reveal>
-          <div className="programme-kicker">Germany-supported public initiative</div>
+          <div className="programme-kicker">2026 round · Applications closed</div>
           <h2>Data Space Accelerator</h2>
           <p>
-            A publicly funded study designed to lower entry barriers to Catena-X.
-            It combines guided onboarding, technical integration and validated
-            industrial use cases, with support for completing one or two
-            validated Catena-X scenarios.
+            The 2026 study helped selected companies explore and validate industrial
+            Catena-X use cases. This round is closed to new applicants. The GATE
+            enquiry form is separate and does not apply for accelerator funding.
           </p>
-          <div className="programme-stat">
-            <strong>Up to €30,000</strong>
-            <span>official programme remuneration for successful completion of the advanced path*</span>
-          </div>
           <a href="https://data-space-accelerator.com/" target="_blank" rel="noreferrer">
             Visit the official programme ↗
           </a>
         </div>
-        <div className="programme-card innovation" data-reveal>
-          <Image src={assetPath("/innovationamp-logo.png")} alt="InnovationAmp" width={400} height={120} />
-          <div className="programme-kicker">European Digital Innovation Hub</div>
-          <h2>Test before you invest.</h2>
-          <p>
-            InnovationAmp accelerates SME digital transformation through AI,
-            big data and high-performance computing expertise, including digital
-            maturity assessment, technical consulting, training and access to
-            advanced technologies before major investment.
-          </p>
-          <a href="https://innovationamp.eu/en/" target="_blank" rel="noreferrer">
-            Discover InnovationAmp ↗
-          </a>
-        </div>
-        <p className="programme-note">
-          *Programme availability, eligibility and remuneration are subject to
-          the official tender rules. For participants outside Germany, the
-          remuneration is recalculated using a purchasing-power index.
-        </p>
       </section>
 
       <section className="section gate-section" id="gate">
@@ -424,31 +406,33 @@ export default function Home() {
       <section className="contact-section" id="contact">
         <div className="contact-intro" data-reveal>
           <p className="eyebrow">Start the conversation</p>
-          <h2>Could your company be among Bulgaria’s first movers?</h2>
+          <h2>What would you like to explore with GATE?</h2>
           <p>
-            Leave your details and the GATE team will contact you to discuss
-            eligibility, data readiness and the most relevant Catena-X use case.
+            Tell us about your goals, data or a possible Catena-X use case.
+            This is a general enquiry, not an application to the Data Space
+            Accelerator or a request for funding.
           </p>
           <div className="contact-assurances">
             <span><i>✓</i> No-obligation initial conversation</span>
-            <span><i>✓</i> Eligibility and opportunity review</span>
-            <span><i>✓</i> Business-first, confidential approach</span>
+            <span><i>✓</i> Discussion of use cases and data readiness</span>
+            <span><i>✓</i> Scope agreed before any work begins</span>
           </div>
         </div>
 
-        <form className="lead-form" onSubmit={handleSubmit} noValidate data-reveal>
+        <form className="lead-form" onSubmit={handleSubmit} data-reveal>
           <div className="form-topline">
-            <span>Expression of interest</span>
+            <span>General Catena-X enquiry</span>
             <small>Fields marked * are required</small>
           </div>
+          <p className="form-context">Company size and revenue ranges help GATE understand your context. They are not eligibility checks for this enquiry.</p>
           <div className="form-grid">
             <label>
               <span>Full name *</span>
-              <input name="fullName" type="text" autoComplete="name" required maxLength={100} placeholder="Your name" />
+              <input name="fullName" type="text" autoComplete="name" required minLength={2} maxLength={100} placeholder="Your name" />
             </label>
             <label>
               <span>Company *</span>
-              <input name="company" type="text" autoComplete="organization" required maxLength={120} placeholder="Company name" />
+              <input name="company" type="text" autoComplete="organization" required minLength={2} maxLength={120} placeholder="Company name" />
             </label>
             <label className={!emailIsValid && emailTouched ? "field-error" : ""}>
               <span>Business email *</span>
@@ -512,7 +496,7 @@ export default function Home() {
             </label>
             <label className="form-wide">
               <span>What would you like to explore?</span>
-              <textarea name="notes" rows={4} maxLength={1500} placeholder="Tell us briefly about your goals, data or current challenge." />
+              <textarea name="notes" rows={4} maxLength={1500} placeholder="Tell us briefly about your goals or current challenge. Do not include confidential data." />
             </label>
             <label className="honeypot" aria-hidden="true">
               Website
@@ -522,18 +506,20 @@ export default function Home() {
           <label className="consent">
             <input name="consent" type="checkbox" required />
             <span>
-              I consent to GATE using these details to contact me about this opportunity. See GATE’s{" "}
+              I consent to GATE using these details to respond to my enquiry. See GATE’s{" "}
               <a href="https://www.gate-ai.eu/en/privacy-policy/" target="_blank" rel="noopener noreferrer">privacy policy</a>.
             </span>
           </label>
           <button className="submit-button" type="submit" disabled={submitting}>
-            <span>{submitting ? "Sending…" : "Request a readiness conversation"}</span>
+            <span>{submitting ? "Sending…" : "Send enquiry to GATE"}</span>
             <i aria-hidden="true">↗</i>
           </button>
           <div className={`form-message ${submitState}`} role="status" aria-live="polite">
-            {submitState === "success" && "Thank you. Your details have been received and the GATE team can now follow up."}
+            {submitState === "success" && "Thank you. Your enquiry has been sent to GATE."}
             {submitState === "error" && "We could not send your details just now. Please try again in a moment."}
-            {submitState === "config" && "The contact form is awaiting its Firebase connection. Please contact GATE directly in the meantime."}
+            {submitState === "config" && (
+              <>The form is temporarily unavailable. Please <a href="https://www.gate-ai.eu/en/contacts/" target="_blank" rel="noreferrer">contact GATE directly</a>.</>
+            )}
           </div>
         </form>
       </section>

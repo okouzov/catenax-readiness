@@ -18,13 +18,13 @@ const siteOrigin = siteBasePath
   : "https://www.gate-ai.eu";
 const siteUrl = `${siteOrigin}${siteBasePath}/`;
 const socialImage = `${siteOrigin}${siteBasePath}/og.png`;
+const description = "Bulgarian automotive companies can contact GATE Institute to discuss Catena-X use cases, data readiness and possible next steps.";
 const gateIcon = `${siteBasePath}/gate-logo-transparent.png`;
 
 export const metadata: Metadata = {
   metadataBase: new URL(siteUrl),
   title: "Catena-X Readiness Service | GATE Institute",
-  description:
-    "A fully EU-funded readiness service helping Bulgarian automotive companies assess eligibility, prepare data and execute Catena-X use cases.",
+  description,
   alternates: {
     canonical: siteUrl,
   },
@@ -33,9 +33,8 @@ export const metadata: Metadata = {
     shortcut: gateIcon,
   },
   openGraph: {
-    title: "From Bulgarian supplier to Catena-X participant",
-    description:
-      "Explore a fully supported route into Europe’s automotive data ecosystem with GATE Institute.",
+    title: "Catena-X Readiness | GATE Institute",
+    description,
     type: "website",
     url: siteUrl,
     images: [
@@ -50,8 +49,7 @@ export const metadata: Metadata = {
   twitter: {
     card: "summary_large_image",
     title: "Catena-X Readiness Service | GATE Institute",
-    description:
-      "A practical, funded route into Europe’s automotive data ecosystem.",
+    description,
     images: [socialImage],
   },
 };

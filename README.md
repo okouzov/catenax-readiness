@@ -5,11 +5,11 @@ for Bulgarian automotive companies.
 
 The page presents:
 
-- the Catena-X opportunity and initial eligibility criteria;
-- the Data Space Accelerator and EDIH InnovationAmp;
+- the Catena-X opportunity and official onboarding guidance;
+- the closed 2026 Data Space Accelerator round and the separate InnovationAmp route;
 - GATE Institute’s data-space and interoperability expertise;
-- the complete six-work-package service offering;
-- an interactive expression-of-interest form backed by Firebase Firestore.
+- six stages of a potential readiness engagement, with scope agreed separately;
+- a general enquiry form backed by Firebase Firestore. It is not a funding application.
 
 ## Run locally
 
@@ -126,17 +126,22 @@ configuration is included in the browser bundle by design, while access to
 stored submissions is enforced by the included Firestore rules and Firebase
 Authentication.
 
+## Catena-X enquiry email notifications
+
+The optional Firebase backend queues a link-only email for each new enquiry.
+GitHub Pages does not deploy this backend. See [Firebase setup](NOTIFICATIONS.md).
+
 ## Content sources
 
-The core proposition and all six work packages come from the supplied
+The readiness stages adapt the work packages in the supplied
 `GATE CatenaX Readiness Service Proposal (2).pptx`.
 
 Additional current programme context is linked directly from:
 
-- [Catena-X official ecosystem overview](https://catena-x.net/ecosystem/overview/)
+- [Catena-X official onboarding guidance](https://catena-x.net/ecosystem/onboarding/)
 - [Data Space Accelerator](https://data-space-accelerator.com/)
-- [InnovationAmp](https://innovationamp.eu/en/)
+- [InnovationAmp application process](https://innovationamp.eu/en/easy-application/)
 - [GATE Institute](https://www.gate-ai.eu/en/home/)
 
-Programme availability, remuneration and final eligibility remain subject to
-the official tender and programme rules.
+InnovationAmp confirms eligibility and service scope separately. Company-size
+and turnover bands in the GATE form are for context, not eligibility checks.

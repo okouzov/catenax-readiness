@@ -44,3 +44,7 @@ next-env.d.ts
 /work/
 /.tmp/
 /.npm-cache/
+
+# Firebase functions and local configuration
+/functions/node_modules/
+/.firebase/

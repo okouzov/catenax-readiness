@@ -260,7 +260,7 @@ nav a:hover {
   padding-bottom: 4px;
 }
 
-.funding-orbit {
+.readiness-orbit {
   align-self: center;
   aspect-ratio: 1;
   display: grid;
@@ -271,7 +271,7 @@ nav a:hover {
   z-index: 3;
 }
 
-.funding-core {
+.readiness-core {
   align-items: center;
   background: var(--ink);
   border-radius: 50%;
@@ -286,8 +286,8 @@ nav a:hover {
   z-index: 4;
 }
 
-.funding-core span,
-.funding-core small {
+.readiness-core span,
+.readiness-core small {
   color: rgba(255,255,255,.7);
   font-family: var(--font-space), sans-serif;
   font-size: 13px;
@@ -295,7 +295,7 @@ nav a:hover {
   text-transform: uppercase;
 }
 
-.funding-core strong {
+.readiness-core strong {
   color: var(--lime);
   font-family: var(--font-space), sans-serif;
   font-size: 42px;
@@ -393,58 +393,36 @@ nav a:hover {
   text-transform: uppercase;
 }
 
-.eligibility-bar {
-  align-items: stretch;
-  background: var(--lime);
-  display: grid;
-  grid-template-columns: 1.3fr repeat(4, 1fr) 1.25fr;
-  min-height: 112px;
-  padding: 0 clamp(24px, 7vw, 110px);
-}
-
-.eligibility-bar > * {
+.intake-notice {
   align-items: center;
-  border-right: 1px solid rgba(11,16,34,.18);
+  background: var(--lime);
   display: flex;
-  justify-content: center;
-  margin: 0;
-  padding: 20px;
+  gap: 20px 36px;
+  justify-content: space-between;
+  min-height: 112px;
+  padding: 22px clamp(24px, 7vw, 110px);
 }
 
-.eligibility-bar > *:first-child {
-  justify-content: flex-start;
-  padding-left: 0;
-}
-
-.eligibility-bar > *:last-child {
-  border: 0;
-  justify-content: flex-end;
-  padding-right: 0;
-}
-
-.eligibility-bar p,
-.eligibility-bar a {
+.intake-notice p {
   font-family: var(--font-space), sans-serif;
-  font-size: 14px;
+  font-size: clamp(18px, 2.2vw, 26px);
   font-weight: 750;
-  letter-spacing: .08em;
-  text-transform: uppercase;
+  line-height: 1.2;
+  margin: 0 0 5px;
 }
 
-.eligibility-bar div {
-  align-content: center;
-  flex-direction: column;
+.intake-notice div > span {
+  font-size: 15px;
+  line-height: 1.5;
 }
 
-.eligibility-bar strong {
-  font-family: var(--font-space), sans-serif;
-  font-size: 28px;
-  line-height: 1;
-}
-
-.eligibility-bar span {
-  font-size: 13px;
-  margin-top: 6px;
+.intake-notice a {
+  border-bottom: 1px solid currentColor;
+  flex-shrink: 0;
+  font-size: 15px;
+  font-weight: 750;
+  padding-bottom: 3px;
+  white-space: nowrap;
 }
 
 .proposal-ribbon {
@@ -724,7 +702,7 @@ nav a:hover {
 .programme-card {
   display: flex;
   flex-direction: column;
-  min-height: 580px;
+  min-height: 430px;
   padding: 55px;
   position: relative;
 }
@@ -768,27 +746,7 @@ nav a:hover {
   font-weight: 700;
   margin-top: auto;
   padding-bottom: 5px;
-}
-
-.programme-stat {
-  border-top: 1px solid rgba(255,255,255,.3);
-  display: grid;
-  gap: 10px;
-  margin-top: 50px;
-  padding-top: 24px;
-}
-
-.programme-stat strong {
-  color: var(--lime);
-  font-family: var(--font-space), sans-serif;
-  font-size: 31px;
-}
-
-.programme-stat span {
-  color: rgba(255,255,255,.68);
-  font-size: 14px;
-  line-height: 1.5;
-  max-width: 420px;
+  padding-top: 12px;
 }
 
 .innovation > img {
@@ -798,14 +756,6 @@ nav a:hover {
   right: 45px;
   top: 40px;
   width: 190px;
-}
-
-.programme-note {
-  color: var(--muted);
-  font-size: 14px;
-  grid-column: 1 / -1;
-  line-height: 1.6;
-  margin: 0;
 }
 
 .gate-section {
@@ -957,6 +907,17 @@ nav a:hover {
   justify-content: space-between;
   margin-bottom: 34px;
   padding-bottom: 20px;
+}
+
+.form-context {
+  color: var(--muted);
+  font-size: 14px;
+  line-height: 1.5;
+  margin: 0 0 20px;
+}
+
+.form-message a {
+  text-decoration: underline;
 }
 
 .form-topline span {
@@ -1668,22 +1629,8 @@ footer {
     padding-bottom: 150px;
   }
 
-  .funding-orbit {
+  .readiness-orbit {
     display: none;
-  }
-
-  .eligibility-bar {
-    grid-template-columns: repeat(4, 1fr);
-    padding: 20px 30px;
-  }
-
-  .eligibility-bar > p,
-  .eligibility-bar > a {
-    grid-column: span 2;
-  }
-
-  .eligibility-bar > *:nth-child(4) {
-    border-right: 0;
   }
 
   .section-heading {
@@ -1820,29 +1767,10 @@ footer {
     font-size: 11px;
   }
 
-  .eligibility-bar {
-    grid-template-columns: 1fr 1fr;
-    padding: 18px 20px;
-  }
-
-  .eligibility-bar > * {
-    border-bottom: 1px solid rgba(11,16,34,.18);
-    min-height: 80px;
-  }
-
-  .eligibility-bar > p,
-  .eligibility-bar > a {
-    grid-column: 1 / -1;
-    justify-content: center;
-    padding: 18px 0;
-  }
-
-  .eligibility-bar > *:nth-child(even) {
-    border-right: 0;
-  }
-
-  .eligibility-bar > a {
-    border-bottom: 0;
+  .intake-notice {
+    align-items: flex-start;
+    flex-direction: column;
+    padding: 22px 20px;
   }
 
   .section,
@@ -1910,19 +1838,20 @@ footer {
   }
 
   .programme-card {
-    min-height: 590px;
+    min-height: 0;
     padding: 38px 28px;
   }
 
   .innovation > img {
-    height: 46px;
-    right: 28px;
-    top: 28px;
-    width: 140px;
+    align-self: flex-start;
+    height: 38px;
+    margin-bottom: 20px;
+    position: static;
+    width: 130px;
   }
 
-  .programme-note {
-    grid-column: 1;
+  .programme-card h2 {
+    margin-top: 30px;
   }
 
   .gate-section {
